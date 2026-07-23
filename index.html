@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Health Monitoring</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<header>
+
+<div class="logo">
+🩸 Blood Health
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+
+<a href="#">Monitoring</a>
+
+<a href="#">Kesehatan</a>
+
+<a href="#">Tentang</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Monitoring dan Manajemen Kesehatan Golongan Darah</h1>
+
+<p>
+Website modern untuk memonitor data kesehatan berdasarkan golongan darah,
+menampilkan BMI, tekanan darah, denyut nadi dan rekomendasi kesehatan.
+</p>
+
+<button onclick="scrollToForm()">Mulai Monitoring</button>
+
+</div>
+
+</section>
+
+<section class="container">
+
+<h2>Input Data Pasien</h2>
+
+<div class="card">
+
+<div class="input-group">
+
+<label>Nama</label>
+
+<input type="text" id="nama">
+
+</div>
+
+<div class="input-group">
+
+<label>Umur</label>
+
+<input type="number" id="umur">
+
+</div>
+
+<div class="input-group">
+
+<label>Golongan Darah</label>
+
+<select id="golongan">
+
+<option>A</option>
+
+<option>B</option>
+
+<option>AB</option>
+
+<option>O</option>
+
+</select>
+
+</div>
+
+<div class="input-group">
+
+<label>Tinggi Badan (cm)</label>
+
+<input type="number" id="tinggi">
+
+</div>
+
+<div class="input-group">
+
+<label>Berat Badan (kg)</label>
+
+<input type="number" id="berat">
+
+</div>
+
+<div class="input-group">
+
+<label>Tekanan Darah</label>
+
+<input type="text" id="td" placeholder="120/80">
+
+</div>
+
+<div class="input-group">
+
+<label>Denyut Nadi</label>
+
+<input type="number" id="nadi">
+
+</div>
+
+<button onclick="monitoring()">
+Simpan Data
+</button>
+
+</div>
+
+</section>
+
+<section class="hasil">
+
+<h2>Hasil Monitoring</h2>
+
+<div id="output"></div>
+
+</section>
+
+<footer>
+
+Copyright © 2026 Blood Health Monitoring
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
